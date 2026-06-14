@@ -1,0 +1,162 @@
+﻿<Page x:Class="WarehouseEquipment.Views.Pages.CategoriesPage"
+     xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+      Title="Категории"
+      Background="#F5F5F5">
+
+    <Grid Margin="24">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="1*" />
+            <ColumnDefinition Width="24" />
+            <ColumnDefinition Width="1*" />
+        </Grid.ColumnDefinitions>
+
+        <Border Grid.Column="0"
+                Background="White"
+                CornerRadius="12"
+                Padding="16">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="16" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="16" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="Категории"
+                           FontSize="24"
+                           FontWeight="SemiBold" />
+
+                <DataGrid Grid.Row="2"
+                          ItemsSource="{Binding Categories}"
+                          SelectedItem="{Binding SelectedCategory}"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          CanUserAddRows="False"
+                          MouseDoubleClick="CategoriesGrid_OnMouseDoubleClick">
+
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Название" Binding="{Binding Name}" Width="2*" />
+                        <DataGridTextColumn Header="Подразделение" Binding="{Binding DepartmentName}" Width="2*" />
+                    </DataGrid.Columns>
+                </DataGrid>
+
+                <StackPanel Grid.Row="4">
+                    <ComboBox ItemsSource="{Binding Departments}"
+                              SelectedItem="{Binding SelectedDepartment}"
+                              DisplayMemberPath="Name"
+                              materialDesign:HintAssist.Hint="Подразделение"
+                              Height="44"
+                              Margin="0 0 0 12" />
+
+                    <TextBox Text="{Binding CategoryName, UpdateSourceTrigger=PropertyChanged}"
+                             materialDesign:HintAssist.Hint="Название категории"
+                             Height="44"
+                             Margin="0 0 0 12" />
+
+                    <TextBox Text="{Binding CategoryDescription, UpdateSourceTrigger=PropertyChanged}"
+                             materialDesign:HintAssist.Hint="Описание"
+                             Height="80"
+                             TextWrapping="Wrap"
+                             AcceptsReturn="True"
+                             Margin="0 0 0 12" />
+
+                    <StackPanel Orientation="Horizontal">
+                        <Button Content="Сохранить"
+                                Command="{Binding SaveCategoryCommand}"
+                                Margin="0 0 8 0"
+                                MinWidth="100" />
+
+                        <Button Content="Очистить"
+                                Command="{Binding ClearCategoryFormCommand}"
+                                Margin="0 0 8 0"
+                                MinWidth="90" />
+
+                        <Button Content="Удалить"
+                                Command="{Binding DeleteCategoryCommand}"
+                                MinWidth="90" />
+                    </StackPanel>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Border Grid.Column="2"
+                Background="White"
+                CornerRadius="12"
+                Padding="16">
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="16" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="16" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <TextBlock Text="Подкатегории"
+                           FontSize="24"
+                           FontWeight="SemiBold" />
+
+                <DataGrid Grid.Row="2"
+                          ItemsSource="{Binding SubCategories}"
+                          SelectedItem="{Binding SelectedSubCategory}"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          CanUserAddRows="False"
+                          MouseDoubleClick="SubCategoriesGrid_OnMouseDoubleClick">
+
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Название" Binding="{Binding Name}" Width="2*" />
+                        <DataGridTextColumn Header="Категория" Binding="{Binding CategoryName}" Width="2*" />
+                    </DataGrid.Columns>
+                </DataGrid>
+
+                <StackPanel Grid.Row="4">
+                    <ComboBox ItemsSource="{Binding Categories}"
+                              SelectedItem="{Binding SelectedCategory}"
+                              DisplayMemberPath="Name"
+                              materialDesign:HintAssist.Hint="Родительская категория"
+                              Height="44"
+                              Margin="0 0 0 12" />
+
+                    <TextBox Text="{Binding SubCategoryName, UpdateSourceTrigger=PropertyChanged}"
+                             materialDesign:HintAssist.Hint="Название подкатегории"
+                             Height="44"
+                             Margin="0 0 0 12" />
+
+                    <TextBox Text="{Binding SubCategoryDescription, UpdateSourceTrigger=PropertyChanged}"
+                             materialDesign:HintAssist.Hint="Описание"
+                             Height="80"
+                             TextWrapping="Wrap"
+                             AcceptsReturn="True"
+                             Margin="0 0 0 12" />
+
+                    <TextBlock Text="{Binding ErrorMessage}"
+                               Foreground="#D32F2F"
+                               TextWrapping="Wrap"
+                               Margin="0 0 0 12" />
+
+                    <StackPanel Orientation="Horizontal">
+                        <Button Content="Сохранить"
+                                Command="{Binding SaveSubCategoryCommand}"
+                                Margin="0 0 8 0"
+                                MinWidth="100" />
+
+                        <Button Content="Очистить"
+                                Command="{Binding ClearSubCategoryFormCommand}"
+                                Margin="0 0 8 0"
+                                MinWidth="90" />
+
+                        <Button Content="Удалить"
+                                Command="{Binding DeleteSubCategoryCommand}"
+                                MinWidth="90" />
+                    </StackPanel>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Page>

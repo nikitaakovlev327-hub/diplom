@@ -1,0 +1,2305 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\stockrequestspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\stockrequestspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\stockrequestsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\stockrequestsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\stockoperationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\stockoperationspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\stock\\stockrequestsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\stock\\stockrequestsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\userspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\userspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\userspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\users\\userroletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\users\\userroletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\windows\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\warehousesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\warehousesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\warehousespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\warehousespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\stockoperationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\stockoperationsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\categoriesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\categoriesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\stockoperationtypeoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\stockoperationtypeoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\suppliersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\suppliersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\departmentsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\departmentsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\departmentspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\departmentspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\stockbalancespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\stockbalancespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\stockbalancespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\stockbalancespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\stockoperationspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\stockoperationspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\stockrequestspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\stockrequestspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}|Tools\\Tools.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\tools\\mainconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}|Tools\\Tools.csproj|solutionrelative:tools\\mainconnector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}|Tools\\Tools.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\tools\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D4A677C-FEED-93AC-CD67-9EF0FCEFC24C}|Tools\\Tools.csproj|solutionrelative:tools\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\users\\repository\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\users\\repository\\usersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\users\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\users\\usersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\equipment\\iequipmentitemsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\equipment\\iequipmentitemsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\equipment\\iequipmentitemsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\equipment\\iequipmentitemsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\manufacturers\\imanufacturersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\manufacturers\\imanufacturersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\manufacturers\\imanufacturersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\manufacturers\\imanufacturersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\categoryes\\categoryblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\categoryes\\categoryblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\dashboard\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\dashboard\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\categoryes\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\categoryes\\icategoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\categoryes\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\categoryes\\icategoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\categoryes\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\categoryes\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\equipment\\equipmentitemsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\equipment\\equipmentitemsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\equipment\\equipmentitemblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\equipment\\equipmentitemblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\dashboard\\dashboardrecentoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\dashboard\\dashboardrecentoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\windows\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\warehousespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\warehousespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\usersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\usersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\stockbalancesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\stockbalancesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\equipmentitemsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\equipmentitemsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\equipmentitemspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\equipmentitemspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\equipmentitemspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\equipmentitemspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\roleoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\roleoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\reportsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\placeholderpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\placeholderpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\manufacturersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\manufacturersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\manufacturerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\manufacturerspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\supplierspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\supplierspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\departmentspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\departmentspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\departments\\repository\\departmentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\departments\\repository\\departmentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\reportspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\manufacturerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\manufacturerspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\directoriespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\directoriespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\directoriespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\directoriespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\dashboardpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\categoriespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\categoriespage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\exportreports\\reportsexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\exportreports\\reportsexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\exportreports\\ireportsexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\exportreports\\ireportsexportservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\auth\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\users\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\users\\currentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\reportspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\dashboardpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\dashboard\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\dashboard\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\dashboard\\repository\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\dashboard\\repository\\dashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\dashboard\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\dashboard\\idashboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\dashboard\\dashboardsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\dashboard\\dashboardsummary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\reports\\reportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\reports\\reportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\reports\\ireportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\reports\\ireportsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\reports\\repository\\reportsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\reports\\repository\\reportsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\reports\\ireportsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\reports\\ireportsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\reports\\requestreportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\reports\\requestreportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\reports\\operationreportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\reports\\operationreportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\reports\\balancereportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\reports\\balancereportitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\stock\\istockrequestsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\stock\\istockrequestsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\stock\\repository\\stockrequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\stock\\repository\\stockrequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\stock\\istockrequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\stock\\istockrequestsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockrequestblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockrequestblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockrequestitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockrequestitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockrequeststatustype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockrequeststatustype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\stock\\stockoperationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\stock\\stockoperationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\stock\\istockoperationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\stock\\istockoperationsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\stock\\repository\\stockoperationsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\stock\\repository\\stockoperationsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\stock\\istockoperationsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\stock\\istockoperationsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockoperationblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockoperationblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockoperation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockoperationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockoperationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\stock\\stockbalancesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\stock\\stockbalancesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\stock\\istockbalancesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\stock\\istockbalancesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\stock\\repository\\stockbalancesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\stock\\repository\\stockbalancesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\stock\\istockbalancesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\stock\\istockbalancesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockbalanceblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockbalanceblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\stock\\stockbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\stock\\stockbalance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\manufacturers\\manufacturersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\manufacturers\\manufacturersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\categoryes\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\categoryes\\categoriesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\warehouses\\warehousesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\warehouses\\warehousesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\warehouses\\iwarehousesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\warehouses\\iwarehousesservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\manufacturers\\repository\\manufacturersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\manufacturers\\repository\\manufacturersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\categoryes\\repository\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\categoryes\\repository\\categoriesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\warehouses\\repository\\warehousesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\warehouses\\repository\\warehousesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\warehouses\\iwarehousesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\warehouses\\iwarehousesrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\departments\\departmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\departments\\departmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\departments\\idepartmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\departments\\idepartmentsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\equipment\\repository\\equipmentitemsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\equipment\\repository\\equipmentitemsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\equipment\\equipmentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\equipment\\equipmentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\warehouseequipment\\views\\pages\\categoriespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DED98016-78F6-D2EC-C857-311444305E25}|WarehouseEquipment\\WarehouseEquipment.csproj|solutionrelative:warehouseequipment\\views\\pages\\categoriespage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\manufacturers\\manufacturerblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\manufacturers\\manufacturerblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\categoryes\\subcategoryblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\categoryes\\subcategoryblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\manufacturers\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\manufacturers\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\categoryes\\subcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\categoryes\\subcategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\warehouses\\warehouseblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\warehouses\\warehouseblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\warehouses\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\warehouses\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\departments\\departmentblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\departments\\departmentblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\departments\\idepartmentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\departments\\idepartmentsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\users\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\users\\iusersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\users\\userblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\users\\userblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\departments\\appuserlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\departments\\appuserlistitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\departments\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\departments\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\users\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\users\\iusersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\auth\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\users\\repository\\currentuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\users\\repository\\currentuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\users\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\users\\icurrentuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\users\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\users\\currentuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\users\\loginblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\users\\loginblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\users\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\users\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\suppliers\\isuppliersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\suppliers\\isuppliersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\suppliers\\repository\\models\\supplierdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\suppliers\\repository\\models\\supplierdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\suppliers\\repository\\suppliersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\suppliers\\repository\\suppliersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\service\\suppliers\\suppliersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02B79BC5-153E-2FD9-CAE3-8149E0D9044F}|Service\\Service.csproj|solutionrelative:service\\suppliers\\suppliersservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\services\\suppliers\\isuppliersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\services\\suppliers\\isuppliersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\suppliers\\supplierblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\suppliers\\supplierblank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\users\\oscar\\desktop\\warehouseequipment\\warehouseequipment\\domain\\suppliers\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\suppliers\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StockRequestsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockRequestsViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\StockRequestsViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockRequestsViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\StockRequestsViewModel.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAswGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:43:19.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StockRequestsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T19:44:02.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StockRequestsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\StockRequestsService.cs",
+              "RelativeDocumentMoniker": "Service\\Stock\\StockRequestsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\StockRequestsService.cs",
+              "RelativeToolTip": "Service\\Stock\\StockRequestsService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAUwM0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:43:00.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\UsersPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\UsersPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\UsersPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\UsersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T21:30:27.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T20:10:22.283Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAcwFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:02:41.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StockOperationsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T19:33:38.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\UsersPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\UsersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\UsersPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\UsersPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAwDcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:30:44.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WarehousesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\WarehousesViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\WarehousesViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\WarehousesViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\WarehousesViewModel.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAIwDcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:42:08.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\CategoriesViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\CategoriesViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\CategoriesViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\CategoriesViewModel.cs",
+              "ViewState": "AgIAAC4BAAAAAAAAAAAAwCoBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:49:42.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WarehousesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T21:42:32.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StockOperationsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockOperationsViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\StockOperationsViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockOperationsViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\StockOperationsViewModel.cs",
+              "ViewState": "AgIAAL4AAAAAAAAAAAAuwJ8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:33:16.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRoleType.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\UserRoleType.cs",
+              "RelativeDocumentMoniker": "Domain\\Users\\UserRoleType.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\UserRoleType.cs",
+              "RelativeToolTip": "Domain\\Users\\UserRoleType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:45:04.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T21:00:20.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowEAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:56:59.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StockOperationTypeOption.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockOperationTypeOption.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\StockOperationTypeOption.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockOperationTypeOption.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\StockOperationTypeOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:32:45.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SuppliersViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\SuppliersViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\SuppliersViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\SuppliersViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\SuppliersViewModel.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAwMYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:12:38.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\DepartmentsViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\DepartmentsViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\DepartmentsViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\DepartmentsViewModel.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwKYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:37:49.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DepartmentsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T21:38:29.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StockBalancesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T19:25:11.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StockBalancesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\StockBalancesPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:25:28.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StockOperationsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\StockOperationsPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:34:00.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StockRequestsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\StockRequestsPage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:44:46.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MainConnector.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Tools\\MainConnector.cs",
+              "RelativeDocumentMoniker": "Tools\\MainConnector.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Tools\\MainConnector.cs",
+              "RelativeToolTip": "Tools\\MainConnector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:53:06.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Tools\\Result.cs",
+              "RelativeDocumentMoniker": "Tools\\Result.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Tools\\Result.cs",
+              "RelativeToolTip": "Tools\\Result.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAcwBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:56:17.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UsersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\Repository\\UsersRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Users\\Repository\\UsersRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\Repository\\UsersRepository.cs",
+              "RelativeToolTip": "Service\\Users\\Repository\\UsersRepository.cs",
+              "ViewState": "AgIAAMsAAAAAAAAAAAAuwL0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:51:06.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UsersService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\UsersService.cs",
+              "RelativeDocumentMoniker": "Service\\Users\\UsersService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\UsersService.cs",
+              "RelativeToolTip": "Service\\Users\\UsersService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:29:22.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IEquipmentItemsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Equipment\\IEquipmentItemsRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Equipment\\IEquipmentItemsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Equipment\\IEquipmentItemsRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Equipment\\IEquipmentItemsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:05:24.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IEquipmentItemsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Equipment\\IEquipmentItemsService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Equipment\\IEquipmentItemsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Equipment\\IEquipmentItemsService.cs",
+              "RelativeToolTip": "Domain\\Services\\Equipment\\IEquipmentItemsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:06:53.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IManufacturersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Manufacturers\\IManufacturersRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Manufacturers\\IManufacturersRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Manufacturers\\IManufacturersRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Manufacturers\\IManufacturersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:51:07.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IManufacturersService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Manufacturers\\IManufacturersService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Manufacturers\\IManufacturersService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Manufacturers\\IManufacturersService.cs",
+              "RelativeToolTip": "Domain\\Services\\Manufacturers\\IManufacturersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:51:56.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CategoryBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\CategoryBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Categoryes\\CategoryBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\CategoryBlank.cs",
+              "RelativeToolTip": "Domain\\Categoryes\\CategoryBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:47:11.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "DashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Dashboard\\DashboardService.cs",
+              "RelativeDocumentMoniker": "Service\\Dashboard\\DashboardService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Dashboard\\DashboardService.cs",
+              "RelativeToolTip": "Service\\Dashboard\\DashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:01:47.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ICategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Categoryes\\ICategoriesService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Categoryes\\ICategoriesService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Categoryes\\ICategoriesService.cs",
+              "RelativeToolTip": "Domain\\Services\\Categoryes\\ICategoriesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:49:02.208Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ICategoriesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Categoryes\\ICategoriesRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Categoryes\\ICategoriesRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Categoryes\\ICategoriesRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Categoryes\\ICategoriesRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:48:08.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\Category.cs",
+              "RelativeDocumentMoniker": "Domain\\Categoryes\\Category.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\Category.cs",
+              "RelativeToolTip": "Domain\\Categoryes\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:45:56.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EquipmentItemsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Equipment\\EquipmentItemsService.cs",
+              "RelativeDocumentMoniker": "Service\\Equipment\\EquipmentItemsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Equipment\\EquipmentItemsService.cs",
+              "RelativeToolTip": "Service\\Equipment\\EquipmentItemsService.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:07:27.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EquipmentItemBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Equipment\\EquipmentItemBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Equipment\\EquipmentItemBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Equipment\\EquipmentItemBlank.cs",
+              "RelativeToolTip": "Domain\\Equipment\\EquipmentItemBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:04:29.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DashboardRecentOperation.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Dashboard\\DashboardRecentOperation.cs",
+              "RelativeDocumentMoniker": "Domain\\Dashboard\\DashboardRecentOperation.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Dashboard\\DashboardRecentOperation.cs",
+              "RelativeToolTip": "Domain\\Dashboard\\DashboardRecentOperation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:59:05.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UsersViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\UsersViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\UsersViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\UsersViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\UsersViewModel.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAzwG0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:30:05.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Windows\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Windows\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:10:22.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "StockBalancesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockBalancesViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\StockBalancesViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\StockBalancesViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\StockBalancesViewModel.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwDcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:24:47.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Windows\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAA4wEYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:02:08.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "EquipmentItemsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T19:09:32.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EquipmentItemsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\EquipmentItemsPage.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIAwwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:10:03.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "WarehousesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\WarehousesPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAIAwwB4AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:42:48.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "EquipmentItemsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\EquipmentItemsViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\EquipmentItemsViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\EquipmentItemsViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\EquipmentItemsViewModel.cs",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAmwNYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:08:50.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RoleOption.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\RoleOption.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\RoleOption.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\RoleOption.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\RoleOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:29:47.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ReportsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\ReportsViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\ReportsViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\ReportsViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\ReportsViewModel.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAA8wJYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:53:57.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PlaceholderPage.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\PlaceholderPage.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\PlaceholderPage.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\PlaceholderPage.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\PlaceholderPage.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:08:32.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ManufacturersViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\ManufacturersViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\ManufacturersViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\ManufacturersViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\ManufacturersViewModel.cs",
+              "ViewState": "AgIAAKEAAAAAAAAAAAAAwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:53:00.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "WarehouseEquipment\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAcwKgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:04:44.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "ReportsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAApwCkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:55:03.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "ManufacturersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T21:53:24.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\App.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\App.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\App.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T20:14:11.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "DepartmentsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\DepartmentsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:38:51.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "SuppliersPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T20:59:23.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "SuppliersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\SuppliersPage.xaml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:59:42.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "DepartmentsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Departments\\Repository\\DepartmentsRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Departments\\Repository\\DepartmentsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Departments\\Repository\\DepartmentsRepository.cs",
+              "RelativeToolTip": "Service\\Departments\\Repository\\DepartmentsRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAewDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:26:45.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "ManufacturersPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\ManufacturersPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:53:36.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "DirectoriesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:10:19.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DirectoriesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\DirectoriesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T20:10:03.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "DashboardPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:03:44.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CategoriesPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:50:18.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ReportsExportService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\ExportReports\\ReportsExportService.cs",
+              "RelativeDocumentMoniker": "Service\\ExportReports\\ReportsExportService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\ExportReports\\ReportsExportService.cs",
+              "RelativeToolTip": "Service\\ExportReports\\ReportsExportService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAwwCMAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:12:22.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\App.xaml.cs",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\App.xaml.cs",
+              "RelativeToolTip": "WarehouseEquipment\\App.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:11:31.343Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IReportsExportService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\ExportReports\\IReportsExportService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\ExportReports\\IReportsExportService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\ExportReports\\IReportsExportService.cs",
+              "RelativeToolTip": "Domain\\Services\\ExportReports\\IReportsExportService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:11:46.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ReportsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\ReportsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-29T19:54:29.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "CurrentUserService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\CurrentUserService.cs",
+              "RelativeDocumentMoniker": "Service\\Users\\CurrentUserService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\CurrentUserService.cs",
+              "RelativeToolTip": "Service\\Users\\CurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:49:06.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Auth\\AuthService.cs",
+              "RelativeDocumentMoniker": "Service\\Auth\\AuthService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Auth\\AuthService.cs",
+              "RelativeToolTip": "Service\\Auth\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:55:20.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "IDashboardService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Dashboard\\IDashboardService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Dashboard\\IDashboardService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Dashboard\\IDashboardService.cs",
+              "RelativeToolTip": "Domain\\Services\\Dashboard\\IDashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:01:08.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Dashboard\\Repository\\DashboardRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Dashboard\\Repository\\DashboardRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Dashboard\\Repository\\DashboardRepository.cs",
+              "RelativeToolTip": "Service\\Dashboard\\Repository\\DashboardRepository.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAADwv1wAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T20:00:37.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "DashboardPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\DashboardPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T21:07:26.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IDashboardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Dashboard\\IDashboardRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Dashboard\\IDashboardRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Dashboard\\IDashboardRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Dashboard\\IDashboardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:59:48.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "DashboardSummary.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Dashboard\\DashboardSummary.cs",
+              "RelativeDocumentMoniker": "Domain\\Dashboard\\DashboardSummary.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Dashboard\\DashboardSummary.cs",
+              "RelativeToolTip": "Domain\\Dashboard\\DashboardSummary.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:58:39.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "ReportsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Reports\\ReportsService.cs",
+              "RelativeDocumentMoniker": "Service\\Reports\\ReportsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Reports\\ReportsService.cs",
+              "RelativeToolTip": "Service\\Reports\\ReportsService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAIBJwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:53:00.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IReportsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Reports\\IReportsService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Reports\\IReportsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Reports\\IReportsService.cs",
+              "RelativeToolTip": "Domain\\Services\\Reports\\IReportsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:52:33.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "ReportsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Reports\\Repository\\ReportsRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Reports\\Repository\\ReportsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Reports\\Repository\\ReportsRepository.cs",
+              "RelativeToolTip": "Service\\Reports\\Repository\\ReportsRepository.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAQwIEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:52:04.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "IReportsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Reports\\IReportsRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Reports\\IReportsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Reports\\IReportsRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Reports\\IReportsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:51:22.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "RequestReportItem.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Reports\\RequestReportItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Reports\\RequestReportItem.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Reports\\RequestReportItem.cs",
+              "RelativeToolTip": "Domain\\Reports\\RequestReportItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:50:49.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "OperationReportItem.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Reports\\OperationReportItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Reports\\OperationReportItem.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Reports\\OperationReportItem.cs",
+              "RelativeToolTip": "Domain\\Reports\\OperationReportItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:50:21.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "BalanceReportItem.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Reports\\BalanceReportItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Reports\\BalanceReportItem.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Reports\\BalanceReportItem.cs",
+              "RelativeToolTip": "Domain\\Reports\\BalanceReportItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:49:33.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "IStockRequestsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockRequestsService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Stock\\IStockRequestsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockRequestsService.cs",
+              "RelativeToolTip": "Domain\\Services\\Stock\\IStockRequestsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:42:44.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "StockRequestsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\Repository\\StockRequestsRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Stock\\Repository\\StockRequestsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\Repository\\StockRequestsRepository.cs",
+              "RelativeToolTip": "Service\\Stock\\Repository\\StockRequestsRepository.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAQwNYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:42:13.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "IStockRequestsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockRequestsRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Stock\\IStockRequestsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockRequestsRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Stock\\IStockRequestsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:41:51.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "StockRequestBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequestBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockRequestBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequestBlank.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockRequestBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:41:35.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "StockRequestItem.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequestItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockRequestItem.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequestItem.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockRequestItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:41:18.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "StockRequest.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequest.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockRequest.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequest.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockRequest.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:40:23.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "StockRequestStatusType.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequestStatusType.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockRequestStatusType.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockRequestStatusType.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockRequestStatusType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:40:03.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "StockOperationsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\StockOperationsService.cs",
+              "RelativeDocumentMoniker": "Service\\Stock\\StockOperationsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\StockOperationsService.cs",
+              "RelativeToolTip": "Service\\Stock\\StockOperationsService.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAQwKgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:32:13.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "IStockOperationsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockOperationsService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Stock\\IStockOperationsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockOperationsService.cs",
+              "RelativeToolTip": "Domain\\Services\\Stock\\IStockOperationsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:31:49.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "StockOperationsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\Repository\\StockOperationsRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Stock\\Repository\\StockOperationsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\Repository\\StockOperationsRepository.cs",
+              "RelativeToolTip": "Service\\Stock\\Repository\\StockOperationsRepository.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAAAQwFMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:31:13.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "IStockOperationsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockOperationsRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Stock\\IStockOperationsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockOperationsRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Stock\\IStockOperationsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:30:53.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "StockOperationBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockOperationBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockOperationBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockOperationBlank.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockOperationBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:30:31.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "StockOperation.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockOperation.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockOperation.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockOperation.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockOperation.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAxwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:30:13.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "StockOperationType.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockOperationType.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockOperationType.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockOperationType.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockOperationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:28:27.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "StockBalancesService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\StockBalancesService.cs",
+              "RelativeDocumentMoniker": "Service\\Stock\\StockBalancesService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\StockBalancesService.cs",
+              "RelativeToolTip": "Service\\Stock\\StockBalancesService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:24:28.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "IStockBalancesService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockBalancesService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Stock\\IStockBalancesService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockBalancesService.cs",
+              "RelativeToolTip": "Domain\\Services\\Stock\\IStockBalancesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:24:10.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "StockBalancesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\Repository\\StockBalancesRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Stock\\Repository\\StockBalancesRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Stock\\Repository\\StockBalancesRepository.cs",
+              "RelativeToolTip": "Service\\Stock\\Repository\\StockBalancesRepository.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAQwH4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:23:36.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "IStockBalancesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockBalancesRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Stock\\IStockBalancesRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Stock\\IStockBalancesRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Stock\\IStockBalancesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:23:08.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "StockBalanceBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockBalanceBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockBalanceBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockBalanceBlank.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockBalanceBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:22:31.766Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "StockBalance.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockBalance.cs",
+              "RelativeDocumentMoniker": "Domain\\Stock\\StockBalance.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Stock\\StockBalance.cs",
+              "RelativeToolTip": "Domain\\Stock\\StockBalance.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAQwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:22:14.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "WarehousesService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Warehouses\\WarehousesService.cs",
+              "RelativeDocumentMoniker": "Service\\Warehouses\\WarehousesService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Warehouses\\WarehousesService.cs",
+              "RelativeToolTip": "Service\\Warehouses\\WarehousesService.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAuwEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:41:49.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "IWarehousesService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Warehouses\\IWarehousesService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Warehouses\\IWarehousesService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Warehouses\\IWarehousesService.cs",
+              "RelativeToolTip": "Domain\\Services\\Warehouses\\IWarehousesService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:41:30.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "CategoriesService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Categoryes\\CategoriesService.cs",
+              "RelativeDocumentMoniker": "Service\\Categoryes\\CategoriesService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Categoryes\\CategoriesService.cs",
+              "RelativeToolTip": "Service\\Categoryes\\CategoriesService.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAuwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:49:23.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "ManufacturersService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Manufacturers\\ManufacturersService.cs",
+              "RelativeDocumentMoniker": "Service\\Manufacturers\\ManufacturersService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Manufacturers\\ManufacturersService.cs",
+              "RelativeToolTip": "Service\\Manufacturers\\ManufacturersService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwC4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:52:32.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "ManufacturersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Manufacturers\\Repository\\ManufacturersRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Manufacturers\\Repository\\ManufacturersRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Manufacturers\\Repository\\ManufacturersRepository.cs",
+              "RelativeToolTip": "Service\\Manufacturers\\Repository\\ManufacturersRepository.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:51:36.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "CategoriesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Categoryes\\Repository\\CategoriesRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Categoryes\\Repository\\CategoriesRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Categoryes\\Repository\\CategoriesRepository.cs",
+              "RelativeToolTip": "Service\\Categoryes\\Repository\\CategoriesRepository.cs",
+              "ViewState": "AgIAANAAAAAAAAAAAAAuwOQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:48:37.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "WarehousesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Warehouses\\Repository\\WarehousesRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Warehouses\\Repository\\WarehousesRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Warehouses\\Repository\\WarehousesRepository.cs",
+              "RelativeToolTip": "Service\\Warehouses\\Repository\\WarehousesRepository.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:41:05.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "IWarehousesRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Warehouses\\IWarehousesRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Warehouses\\IWarehousesRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Warehouses\\IWarehousesRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Warehouses\\IWarehousesRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:40:19.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "DepartmentsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Departments\\DepartmentsService.cs",
+              "RelativeDocumentMoniker": "Service\\Departments\\DepartmentsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Departments\\DepartmentsService.cs",
+              "RelativeToolTip": "Service\\Departments\\DepartmentsService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA4wDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:37:21.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "IDepartmentsService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Departments\\IDepartmentsService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Departments\\IDepartmentsService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Departments\\IDepartmentsService.cs",
+              "RelativeToolTip": "Domain\\Services\\Departments\\IDepartmentsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:37:00.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "EquipmentItemsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Equipment\\Repository\\EquipmentItemsRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Equipment\\Repository\\EquipmentItemsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Equipment\\Repository\\EquipmentItemsRepository.cs",
+              "RelativeToolTip": "Service\\Equipment\\Repository\\EquipmentItemsRepository.cs",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAQwKkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:06:19.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "EquipmentItem.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Equipment\\EquipmentItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Equipment\\EquipmentItem.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Equipment\\EquipmentItem.cs",
+              "RelativeToolTip": "Domain\\Equipment\\EquipmentItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-29T19:02:54.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "CategoriesPage.xaml",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml",
+              "RelativeDocumentMoniker": "WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml",
+              "RelativeToolTip": "WarehouseEquipment\\Views\\Pages\\CategoriesPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-28T21:50:02.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "ManufacturerBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Manufacturers\\ManufacturerBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Manufacturers\\ManufacturerBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Manufacturers\\ManufacturerBlank.cs",
+              "RelativeToolTip": "Domain\\Manufacturers\\ManufacturerBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:47:45.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "SubCategoryBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\SubCategoryBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Categoryes\\SubCategoryBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\SubCategoryBlank.cs",
+              "RelativeToolTip": "Domain\\Categoryes\\SubCategoryBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:47:26.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Manufacturers\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "Domain\\Manufacturers\\Manufacturer.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Manufacturers\\Manufacturer.cs",
+              "RelativeToolTip": "Domain\\Manufacturers\\Manufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:46:49.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "SubCategory.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\SubCategory.cs",
+              "RelativeDocumentMoniker": "Domain\\Categoryes\\SubCategory.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Categoryes\\SubCategory.cs",
+              "RelativeToolTip": "Domain\\Categoryes\\SubCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:46:22.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "WarehouseBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Warehouses\\WarehouseBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Warehouses\\WarehouseBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Warehouses\\WarehouseBlank.cs",
+              "RelativeToolTip": "Domain\\Warehouses\\WarehouseBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:39:46.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "Warehouse.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Warehouses\\Warehouse.cs",
+              "RelativeDocumentMoniker": "Domain\\Warehouses\\Warehouse.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Warehouses\\Warehouse.cs",
+              "RelativeToolTip": "Domain\\Warehouses\\Warehouse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:39:22.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "DepartmentBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Departments\\DepartmentBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Departments\\DepartmentBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Departments\\DepartmentBlank.cs",
+              "RelativeToolTip": "Domain\\Departments\\DepartmentBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:36:01.588Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "IDepartmentsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Departments\\IDepartmentsRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Departments\\IDepartmentsRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Departments\\IDepartmentsRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Departments\\IDepartmentsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:25:58.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "IUsersService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Users\\IUsersService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Users\\IUsersService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Users\\IUsersService.cs",
+              "RelativeToolTip": "Domain\\Services\\Users\\IUsersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:28:41.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "UserBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\UserBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Users\\UserBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\UserBlank.cs",
+              "RelativeToolTip": "Domain\\Users\\UserBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:25:28.007Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "AppUserListItem.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Departments\\AppUserListItem.cs",
+              "RelativeDocumentMoniker": "Domain\\Departments\\AppUserListItem.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Departments\\AppUserListItem.cs",
+              "RelativeToolTip": "Domain\\Departments\\AppUserListItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:25:04.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Departments\\Department.cs",
+              "RelativeDocumentMoniker": "Domain\\Departments\\Department.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Departments\\Department.cs",
+              "RelativeToolTip": "Domain\\Departments\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T21:24:42.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "IUsersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Users\\IUsersRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Users\\IUsersRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Users\\IUsersRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Users\\IUsersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:50:01.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Auth\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Auth\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Auth\\IAuthService.cs",
+              "RelativeToolTip": "Domain\\Services\\Auth\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:54:49.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "CurrentUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\Repository\\CurrentUserRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Users\\Repository\\CurrentUserRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Users\\Repository\\CurrentUserRepository.cs",
+              "RelativeToolTip": "Service\\Users\\Repository\\CurrentUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:49:24.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "ICurrentUserService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Users\\ICurrentUserService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Users\\ICurrentUserService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Users\\ICurrentUserService.cs",
+              "RelativeToolTip": "Domain\\Services\\Users\\ICurrentUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:48:30.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "CurrentUser.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\CurrentUser.cs",
+              "RelativeDocumentMoniker": "Domain\\Users\\CurrentUser.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\CurrentUser.cs",
+              "RelativeToolTip": "Domain\\Users\\CurrentUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:47:59.61Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "LoginBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\LoginBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Users\\LoginBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\LoginBlank.cs",
+              "RelativeToolTip": "Domain\\Users\\LoginBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:47:36.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 133,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\AppUser.cs",
+              "RelativeDocumentMoniker": "Domain\\Users\\AppUser.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Users\\AppUser.cs",
+              "RelativeToolTip": "Domain\\Users\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:45:31.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 134,
+              "Title": "ISuppliersService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Suppliers\\ISuppliersService.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Suppliers\\ISuppliersService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Suppliers\\ISuppliersService.cs",
+              "RelativeToolTip": "Domain\\Services\\Suppliers\\ISuppliersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:04:09.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 135,
+              "Title": "SupplierDB.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Suppliers\\Repository\\Models\\SupplierDB.cs",
+              "RelativeDocumentMoniker": "Service\\Suppliers\\Repository\\Models\\SupplierDB.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Suppliers\\Repository\\Models\\SupplierDB.cs",
+              "RelativeToolTip": "Service\\Suppliers\\Repository\\Models\\SupplierDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:02:32.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 136,
+              "Title": "SuppliersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Suppliers\\Repository\\SuppliersRepository.cs",
+              "RelativeDocumentMoniker": "Service\\Suppliers\\Repository\\SuppliersRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Suppliers\\Repository\\SuppliersRepository.cs",
+              "RelativeToolTip": "Service\\Suppliers\\Repository\\SuppliersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:02:15.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 137,
+              "Title": "SuppliersService.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Suppliers\\SuppliersService.cs",
+              "RelativeDocumentMoniker": "Service\\Suppliers\\SuppliersService.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Service\\Suppliers\\SuppliersService.cs",
+              "RelativeToolTip": "Service\\Suppliers\\SuppliersService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T20:02:01.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 138,
+              "Title": "ISuppliersRepository.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Suppliers\\ISuppliersRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Services\\Suppliers\\ISuppliersRepository.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Services\\Suppliers\\ISuppliersRepository.cs",
+              "RelativeToolTip": "Domain\\Services\\Suppliers\\ISuppliersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:59:32.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 139,
+              "Title": "SupplierBlank.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Suppliers\\SupplierBlank.cs",
+              "RelativeDocumentMoniker": "Domain\\Suppliers\\SupplierBlank.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Suppliers\\SupplierBlank.cs",
+              "RelativeToolTip": "Domain\\Suppliers\\SupplierBlank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:57:45.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 140,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Suppliers\\Supplier.cs",
+              "RelativeDocumentMoniker": "Domain\\Suppliers\\Supplier.cs",
+              "ToolTip": "C:\\Users\\oscar\\Desktop\\WarehouseEquipment\\WarehouseEquipment\\Domain\\Suppliers\\Supplier.cs",
+              "RelativeToolTip": "Domain\\Suppliers\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-28T19:57:08.923Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

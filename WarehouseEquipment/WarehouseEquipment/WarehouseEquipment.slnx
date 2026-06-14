@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Domain/Domain.csproj" />
+  <Project Path="Service/Service.csproj" />
+  <Project Path="Tools/Tools.csproj" />
+  <Project Path="WarehouseEquipment/WarehouseEquipment.csproj" />
+</Solution>
